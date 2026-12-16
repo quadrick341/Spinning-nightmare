@@ -1,0 +1,6 @@
+{
+  "name": "Dimension Zero",
+  "description": "Multiverse wheel-selection and tactical decision-making RPG across 100 dimensions and 97+ entities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
